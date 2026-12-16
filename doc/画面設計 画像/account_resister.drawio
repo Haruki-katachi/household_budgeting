@@ -1,0 +1,31 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="g8qoK8WA6mWbLgu1bXCB">
+    <mxGraphModel dx="860" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;container=0;" value="アカウント登録" vertex="1">
+          <mxGeometry height="310" width="280" x="250" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-1" parent="ZNDJWreIFdnnXJtF9pW9-2" style="rounded=0;whiteSpace=wrap;html=1;container=1;" value="" vertex="1">
+          <mxGeometry height="270" width="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-3" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="メールアドレス" vertex="1">
+          <mxGeometry height="51.92307692307693" width="256" x="12" y="10.003846153846158" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-4" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="パスワード" vertex="1">
+          <mxGeometry height="62.307692307692314" width="256" x="12" y="79.99615384615385" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-5" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="ニックネーム" vertex="1">
+          <mxGeometry height="51.92307692307693" width="256" x="12" y="149.99846153846156" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-6" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="登録" vertex="1">
+          <mxGeometry height="31.153846153846157" width="90" x="95" y="208.84615384615387" as="geometry" />
+        </mxCell>
+        <mxCell id="CqgxqOG8MEDvEpJMrYU1-1" parent="ZNDJWreIFdnnXJtF9pW9-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#3333FF;" value="ログインへ" vertex="1">
+          <mxGeometry height="30" width="80" x="100" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

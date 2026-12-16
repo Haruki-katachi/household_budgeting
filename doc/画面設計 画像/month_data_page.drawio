@@ -1,0 +1,175 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="2IzU4bA0fWgli4I8MWKh">
+    <mxGraphModel dx="860" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;" value="月別データ" vertex="1">
+          <mxGeometry height="560" width="520" x="160" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-10" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="520" width="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-7" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="◯◯◯◯年◯月" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-9" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="決定" vertex="1">
+          <mxGeometry height="30" width="50" x="110" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-11" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="160" x="10" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-12" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="収支" vertex="1">
+          <mxGeometry height="30" width="60" x="10" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-13" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontStyle=1" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="70" width="135" x="25" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-14" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="170" x="180" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-15" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="収入" vertex="1">
+          <mxGeometry height="30" width="60" x="180" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-16" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontStyle=1" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="80" width="146" x="194" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-17" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="150" x="360" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-18" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="支出" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-19" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="60" width="110" x="380" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-20" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="shape=table;html=1;whiteSpace=wrap;startSize=0;container=1;collapsible=0;childLayout=tableLayout;columnLines=0;rowLines=0;fontSize=16;strokeColor=default;" value="" vertex="1">
+          <mxGeometry height="120" width="486" x="17" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-21" parent="y9kxXjlsg-Bz_rmmTnOX-20" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="40" width="486" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-22" parent="y9kxXjlsg-Bz_rmmTnOX-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="日付" vertex="1">
+          <mxGeometry height="40" width="90" as="geometry">
+            <mxRectangle height="40" width="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-23" parent="y9kxXjlsg-Bz_rmmTnOX-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="収入/支出" vertex="1">
+          <mxGeometry height="40" width="119" x="90" as="geometry">
+            <mxRectangle height="40" width="119" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-24" parent="y9kxXjlsg-Bz_rmmTnOX-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="カテゴリ" vertex="1">
+          <mxGeometry height="40" width="92" x="209" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-33" parent="y9kxXjlsg-Bz_rmmTnOX-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="金額" vertex="1">
+          <mxGeometry height="40" width="93" x="301" as="geometry">
+            <mxRectangle height="40" width="93" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-36" parent="y9kxXjlsg-Bz_rmmTnOX-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="詳細" vertex="1">
+          <mxGeometry height="40" width="92" x="394" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-25" parent="y9kxXjlsg-Bz_rmmTnOX-20" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="40" width="486" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-26" parent="y9kxXjlsg-Bz_rmmTnOX-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=9;strokeColor=inherit;" value="◯◯◯◯-◯◯-◯◯" vertex="1">
+          <mxGeometry height="40" width="90" as="geometry">
+            <mxRectangle height="40" width="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-27" parent="y9kxXjlsg-Bz_rmmTnOX-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="収入" vertex="1">
+          <mxGeometry height="40" width="119" x="90" as="geometry">
+            <mxRectangle height="40" width="119" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-28" parent="y9kxXjlsg-Bz_rmmTnOX-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="◯◯◯◯" vertex="1">
+          <mxGeometry height="40" width="92" x="209" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-34" parent="y9kxXjlsg-Bz_rmmTnOX-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="◯◯◯◯◯円" vertex="1">
+          <mxGeometry height="40" width="93" x="301" as="geometry">
+            <mxRectangle height="40" width="93" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-37" parent="y9kxXjlsg-Bz_rmmTnOX-25" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;fontColor=#0000CC;" value="詳細" vertex="1">
+          <mxGeometry height="40" width="92" x="394" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-29" parent="y9kxXjlsg-Bz_rmmTnOX-20" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="40" width="486" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-30" parent="y9kxXjlsg-Bz_rmmTnOX-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=9;strokeColor=inherit;" value="◯◯◯◯-◯◯-◯◯" vertex="1">
+          <mxGeometry height="40" width="90" as="geometry">
+            <mxRectangle height="40" width="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-31" parent="y9kxXjlsg-Bz_rmmTnOX-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="支出" vertex="1">
+          <mxGeometry height="40" width="119" x="90" as="geometry">
+            <mxRectangle height="40" width="119" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-32" parent="y9kxXjlsg-Bz_rmmTnOX-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="◯◯◯◯" vertex="1">
+          <mxGeometry height="40" width="92" x="209" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-35" parent="y9kxXjlsg-Bz_rmmTnOX-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="40" width="93" x="301" as="geometry">
+            <mxRectangle height="40" width="93" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9kxXjlsg-Bz_rmmTnOX-38" parent="y9kxXjlsg-Bz_rmmTnOX-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;fontSize=12;strokeColor=inherit;fontColor=#0000CC;" value="詳細" vertex="1">
+          <mxGeometry height="40" width="92" x="394" as="geometry">
+            <mxRectangle height="40" width="92" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-1" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="180" width="260" x="10" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-2" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="45" x="17.5" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-3" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="45" x="70" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-5" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="40" x="125" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-6" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="カテゴリ別収入" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-7" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="40" x="170" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-8" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="220" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-9" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="190" width="210" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-10" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="130" width="40" x="300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-11" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="カテゴリ別支出" vertex="1">
+          <mxGeometry height="30" width="90" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-12" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="40" x="350" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-13" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="90" width="40" x="400" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="2AdyHhVlEdfQWgsAVw_f-14" parent="y9kxXjlsg-Bz_rmmTnOX-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="40" x="450" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

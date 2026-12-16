@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="GRW9-Lz_X2-ePShK6puQ">
+    <mxGraphModel dx="860" dy="431" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3jOfDgUk8WlHdAEavgPK-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=38;" value="ログイン画面" vertex="1">
+          <mxGeometry height="285" width="212.5" x="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3jOfDgUk8WlHdAEavgPK-1" parent="3jOfDgUk8WlHdAEavgPK-5" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="250" width="211" x="1.5" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="3jOfDgUk8WlHdAEavgPK-2" parent="3jOfDgUk8WlHdAEavgPK-5" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="メールアドレス" vertex="1">
+          <mxGeometry height="30" width="191" x="11.5" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3jOfDgUk8WlHdAEavgPK-3" parent="3jOfDgUk8WlHdAEavgPK-5" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="パスワード" vertex="1">
+          <mxGeometry height="30" width="192" x="10.25" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="3jOfDgUk8WlHdAEavgPK-4" parent="3jOfDgUk8WlHdAEavgPK-5" style="rounded=0;whiteSpace=wrap;html=1;" value="ログイン" vertex="1">
+          <mxGeometry height="40" width="126" x="43.25" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Rxaezvool8qg35ZjXyK0-1" parent="3jOfDgUk8WlHdAEavgPK-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;" value="メールアドレスまたはパスワードが違います" vertex="1">
+          <mxGeometry height="55" width="190" x="10" y="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,43 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="myW_dKlvOnNmE6clobGW">
+    <mxGraphModel dx="860" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;" value="新規収入・支出記録登録" vertex="1">
+          <mxGeometry height="400" width="320" x="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-3" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="360" width="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-4" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="日付" vertex="1">
+          <mxGeometry height="40" width="300" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-6" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="カテゴリ" vertex="1">
+          <mxGeometry height="40" width="300" x="10" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-7" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="金額" vertex="1">
+          <mxGeometry height="40" width="300" x="10" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-8" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="説明" vertex="1">
+          <mxGeometry height="70" width="300" x="10" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="rm44TaUuGg_XoEWp9Rn7-9" parent="rm44TaUuGg_XoEWp9Rn7-2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="登録" vertex="1">
+          <mxGeometry height="20" width="65" x="127.5" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="vybgAHVaA8K4wdU30Wdp-1" parent="rm44TaUuGg_XoEWp9Rn7-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vybgAHVaA8K4wdU30Wdp-2" parent="rm44TaUuGg_XoEWp9Rn7-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="収入" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="vybgAHVaA8K4wdU30Wdp-3" parent="rm44TaUuGg_XoEWp9Rn7-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="17.5" width="17.5" x="100" y="131.25" as="geometry" />
+        </mxCell>
+        <mxCell id="vybgAHVaA8K4wdU30Wdp-4" parent="rm44TaUuGg_XoEWp9Rn7-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="支出" vertex="1">
+          <mxGeometry height="30" width="60" x="110" y="125" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="GNfGcWFyC3_Ce-4eL1Y5">
+    <mxGraphModel dx="793" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=50;" value="トップページ" vertex="1">
+          <mxGeometry height="440" width="600" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-3" parent="j7GAotU_EPwv3nCQKJUS-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="390" width="600" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-4" parent="j7GAotU_EPwv3nCQKJUS-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="280" x="20" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-5" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=26;" value="&lt;font&gt;◯◯◯◯円&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="280" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-6" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;今月の収支&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="20" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-8" parent="j7GAotU_EPwv3nCQKJUS-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="260" x="320" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-9" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="今年の収支" vertex="1">
+          <mxGeometry height="40" width="90" x="320" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-10" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=26;fontStyle=1" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="80" width="230" x="335" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-11" parent="j7GAotU_EPwv3nCQKJUS-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="170" width="280" x="20" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-12" parent="j7GAotU_EPwv3nCQKJUS-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="165" width="165" x="77.5" y="262.5" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-13" parent="j7GAotU_EPwv3nCQKJUS-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="80" width="80" x="120" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-14" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="今月の収入" vertex="1">
+          <mxGeometry height="30" width="80" x="20" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-15" parent="j7GAotU_EPwv3nCQKJUS-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="170" width="260" x="320" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-16" parent="j7GAotU_EPwv3nCQKJUS-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="155" width="155" x="372.5" y="267.5" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-17" parent="j7GAotU_EPwv3nCQKJUS-2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="◯◯◯◯円" vertex="1">
+          <mxGeometry height="80" width="80" x="410" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="j7GAotU_EPwv3nCQKJUS-18" parent="j7GAotU_EPwv3nCQKJUS-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="今月の支出" vertex="1">
+          <mxGeometry height="30" width="80" x="320" y="262.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

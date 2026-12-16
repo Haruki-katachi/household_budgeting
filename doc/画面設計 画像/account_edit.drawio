@@ -1,0 +1,31 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="g8qoK8WA6mWbLgu1bXCB">
+    <mxGraphModel dx="860" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;container=0;" value="アカウント登録" vertex="1">
+          <mxGeometry height="350" width="280" x="250" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-1" parent="ZNDJWreIFdnnXJtF9pW9-2" style="rounded=0;whiteSpace=wrap;html=1;container=1;" value="" vertex="1">
+          <mxGeometry height="310" width="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-3" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="メールアドレス" vertex="1">
+          <mxGeometry height="59.61538461538462" width="256" x="12" y="11.48589743589744" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-4" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="現在のパスワード" vertex="1">
+          <mxGeometry height="48.15" width="256" x="12" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-5" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="ニックネーム" vertex="1">
+          <mxGeometry height="59.61538461538462" width="256" x="12" y="180.00045584045586" as="geometry" />
+        </mxCell>
+        <mxCell id="ZNDJWreIFdnnXJtF9pW9-6" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="更新" vertex="1">
+          <mxGeometry height="35.769230769230774" width="90" x="95" y="252.58817663817666" as="geometry" />
+        </mxCell>
+        <mxCell id="hbkjk__rkfg7HPLSrAIy-1" parent="ZNDJWreIFdnnXJtF9pW9-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="新しいパスワード" vertex="1">
+          <mxGeometry height="41.85" width="258" x="12" y="134.08" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
