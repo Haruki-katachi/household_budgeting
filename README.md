@@ -27,10 +27,10 @@
 
 2. リポジトリをクローン
 
-3. htdocsディレクトリ配下(windowsではC:\xampp\htdocs\)にsrcディレクトリをコピーしてからディレクトリ名を好きな名前（英字推奨）に変更（この名前がURLになる）
+3. htdocsディレクトリ配下(windowsではC:\xampp\htdocs\)にsrcディレクトリをコピーしてからディレクトリ名をhousehold_budgetngに変更（この名前がURLになる）
 
 4. xamppからapacheとMySQLを起動
 
 5. http://localhost/phpmyadmin/ にブラウザで接続後[household_budgeting.sql](/doc/household_budgeting.sql)をインポートする
 
-6. http://localhost/(3で決めた名前)/ にブラウザで接続
+6. http://localhost/household_budgeting/ にブラウザで接続
