@@ -31,6 +31,6 @@
 
 4. xamppからapacheとMySQLを起動
 
-5. http://localhost/phpmyadmin/ にブラウザで接続後[household_budgeting.sql](./doc/household_budgeting.sql)をインポートする
+5. http://localhost/phpmyadmin/ にブラウザで接続後データベースhousehold_budgetingを作成して[household_budgeting.sql](./doc/household_budgeting.sql)をインポートする
 
 6. http://localhost/household_budgeting/ にブラウザで接続
