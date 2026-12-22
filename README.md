@@ -27,7 +27,7 @@
 
 2. リポジトリをクローン
 
-3. htdocsディレクトリ配下(windowsではC:\xampp\htdocs\)にsrcディレクトリをコピーしてからディレクトリ名をhousehold_budgetngに変更（この名前がURLになる）
+3. htdocsディレクトリ配下(windowsではC:\xampp\htdocs\)にsrcディレクトリをコピーしてからディレクトリ名をhousehold_budgetingに変更（この名前がURLになる）
 
 4. xamppからapacheとMySQLを起動
 
